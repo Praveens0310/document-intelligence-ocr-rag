@@ -1,0 +1,702 @@
+{
+  "ocr": {
+    "per_document": [
+      {
+        "doc_id": "RX-001",
+        "doc_type": "prescription",
+        "char_accuracy": 0.987,
+        "word_accuracy": 1.0,
+        "mean_confidence": 94.9
+      },
+      {
+        "doc_id": "RX-002",
+        "doc_type": "prescription",
+        "char_accuracy": 0.969,
+        "word_accuracy": 0.982,
+        "mean_confidence": 95.2
+      },
+      {
+        "doc_id": "LAB-001",
+        "doc_type": "lab_report",
+        "char_accuracy": 0.991,
+        "word_accuracy": 0.988,
+        "mean_confidence": 94.7
+      },
+      {
+        "doc_id": "LAB-002",
+        "doc_type": "lab_report",
+        "char_accuracy": 0.986,
+        "word_accuracy": 0.976,
+        "mean_confidence": 94.9
+      },
+      {
+        "doc_id": "INV-001",
+        "doc_type": "invoice",
+        "char_accuracy": 0.893,
+        "word_accuracy": 1.0,
+        "mean_confidence": 93.3
+      },
+      {
+        "doc_id": "INV-002",
+        "doc_type": "invoice",
+        "char_accuracy": 0.931,
+        "word_accuracy": 1.0,
+        "mean_confidence": 91.9
+      },
+      {
+        "doc_id": "CF-001",
+        "doc_type": "clinical_form",
+        "char_accuracy": 0.988,
+        "word_accuracy": 1.0,
+        "mean_confidence": 94.3
+      },
+      {
+        "doc_id": "CF-002",
+        "doc_type": "clinical_form",
+        "char_accuracy": 0.987,
+        "word_accuracy": 1.0,
+        "mean_confidence": 95.0
+      }
+    ],
+    "summary": {
+      "mean_char_accuracy": 0.967,
+      "mean_word_accuracy": 0.993,
+      "mean_confidence": 94.3
+    }
+  },
+  "field_extraction": {
+    "per_field": [
+      {
+        "doc_id": "RX-001",
+        "doc_type": "prescription",
+        "field": "patient_name",
+        "expected": "Aarav Sharma",
+        "got": "Aarav Sharma Age : 34 years Doctor : Dr. Meera Nair General Medicine",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-001",
+        "doc_type": "prescription",
+        "field": "age",
+        "expected": "34",
+        "got": "34",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-001",
+        "doc_type": "prescription",
+        "field": "doctor_name",
+        "expected": "Dr. Meera Nair",
+        "got": "Dr. Meera Nair General Medicine",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-001",
+        "doc_type": "prescription",
+        "field": "date",
+        "expected": "12 March 2026",
+        "got": "12 March 2026",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-001",
+        "doc_type": "prescription",
+        "field": "drug_1",
+        "expected": "Amoxicillin",
+        "got": "Amoxicillin Dosage",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-001",
+        "doc_type": "prescription",
+        "field": "dosage_1",
+        "expected": "500 mg",
+        "got": "1 : 500 mg",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-001",
+        "doc_type": "prescription",
+        "field": "instruction_1",
+        "expected": "1 tablet three times a day for 7 days",
+        "got": "Amoxicillin Dosage 1 : 500 mg Instructions 1 : 1 tablet three times a day",
+        "correct": false
+      },
+      {
+        "doc_id": "RX-001",
+        "doc_type": "prescription",
+        "field": "drug_2",
+        "expected": "Paracetamol",
+        "got": "Paracetamol Dosage 2 : 650 mg Instructions 2 : 1 tablet twice a day for 5 days This is a synthetic test document",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-001",
+        "doc_type": "prescription",
+        "field": "dosage_2",
+        "expected": "650 mg",
+        "got": "2 : 650 mg",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-002",
+        "doc_type": "prescription",
+        "field": "patient_name",
+        "expected": "Priya Verma",
+        "got": "Priya Verma Age : 28 years Doctor : Dr. Arjun Patel General Medicine",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-002",
+        "doc_type": "prescription",
+        "field": "age",
+        "expected": "28",
+        "got": "28",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-002",
+        "doc_type": "prescription",
+        "field": "doctor_name",
+        "expected": "Dr. Arjun Patel",
+        "got": "Arjun Patel General Medicine",
+        "correct": false
+      },
+      {
+        "doc_id": "RX-002",
+        "doc_type": "prescription",
+        "field": "date",
+        "expected": "18 March 2026",
+        "got": "18 March 2026",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-002",
+        "doc_type": "prescription",
+        "field": "drug_1",
+        "expected": "Cetirizine",
+        "got": "Cetirizine Dosage",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-002",
+        "doc_type": "prescription",
+        "field": "dosage_1",
+        "expected": "10 mg",
+        "got": "1 : 10 mg",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-002",
+        "doc_type": "prescription",
+        "field": "instruction_1",
+        "expected": "1 tablet once a day at night for 10 days",
+        "got": "Cetirizine Dosage 1 : 10 mg",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-002",
+        "doc_type": "prescription",
+        "field": "drug_2",
+        "expected": "Omeprazole",
+        "got": "Omeprazole Dosage",
+        "correct": true
+      },
+      {
+        "doc_id": "RX-002",
+        "doc_type": "prescription",
+        "field": "dosage_2",
+        "expected": "20 mg",
+        "got": "2 : 20 mg",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-001",
+        "doc_type": "lab_report",
+        "field": "patient_name",
+        "expected": "Aarav Sharma",
+        "got": "Aarav Sharma",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-001",
+        "doc_type": "lab_report",
+        "field": "age",
+        "expected": "34",
+        "got": "34 years",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-001",
+        "doc_type": "lab_report",
+        "field": "date",
+        "expected": "12 March 2026",
+        "got": "12 March 2026",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-001",
+        "doc_type": "lab_report",
+        "field": "test_1",
+        "expected": "Haemoglobin",
+        "got": "Haemoglobin - 13. 8 g / dL",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-001",
+        "doc_type": "lab_report",
+        "field": "test_1_value",
+        "expected": "13.8",
+        "got": "Haemoglobin - 13. 8 g / dL",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-001",
+        "doc_type": "lab_report",
+        "field": "test_1_unit",
+        "expected": "g/dL",
+        "got": "Haemoglobin - 13. 8 g / dL",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-001",
+        "doc_type": "lab_report",
+        "field": "test_1_range",
+        "expected": "13.0 - 17.0",
+        "got": "13. 0 - 17. 0",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-001",
+        "doc_type": "lab_report",
+        "field": "test_2",
+        "expected": "Fasting Glucose",
+        "got": "Fasting Glucose - 98 mg / dL",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-001",
+        "doc_type": "lab_report",
+        "field": "test_2_value",
+        "expected": "98",
+        "got": "Fasting Glucose - 98 mg / dL",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-002",
+        "doc_type": "lab_report",
+        "field": "patient_name",
+        "expected": "Priya Verma",
+        "got": "Priya Verma",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-002",
+        "doc_type": "lab_report",
+        "field": "age",
+        "expected": "28",
+        "got": "28 years",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-002",
+        "doc_type": "lab_report",
+        "field": "date",
+        "expected": "19 March 2026",
+        "got": "19 March 2026",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-002",
+        "doc_type": "lab_report",
+        "field": "test_1",
+        "expected": "Haemoglobin",
+        "got": "Haemoglobin - 12. 1 g / dL",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-002",
+        "doc_type": "lab_report",
+        "field": "test_1_value",
+        "expected": "12.1",
+        "got": "Haemoglobin - 12. 1 g / dL",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-002",
+        "doc_type": "lab_report",
+        "field": "test_1_unit",
+        "expected": "g/dL",
+        "got": "Haemoglobin - 12. 1 g / dL",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-002",
+        "doc_type": "lab_report",
+        "field": "test_1_range",
+        "expected": "12.0 - 15.5",
+        "got": "12. 0 - 15. 5",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-002",
+        "doc_type": "lab_report",
+        "field": "test_2",
+        "expected": "Vitamin D",
+        "got": "Vitamin D - 22 ng / mL",
+        "correct": true
+      },
+      {
+        "doc_id": "LAB-002",
+        "doc_type": "lab_report",
+        "field": "test_2_value",
+        "expected": "22",
+        "got": "Vitamin D - 22 ng / mL",
+        "correct": true
+      },
+      {
+        "doc_id": "INV-001",
+        "doc_type": "invoice",
+        "field": "invoice_no",
+        "expected": "INV-2026-0142",
+        "got": "INV - 2026 - 0142",
+        "correct": true
+      },
+      {
+        "doc_id": "INV-001",
+        "doc_type": "invoice",
+        "field": "vendor",
+        "expected": "MediSupply Pharma Distributors",
+        "got": "TAX INVOICE MediSupply Pharma Distributors",
+        "correct": true
+      },
+      {
+        "doc_id": "INV-001",
+        "doc_type": "invoice",
+        "field": "date",
+        "expected": "15 March 2026",
+        "got": "15 March 2026",
+        "correct": true
+      },
+      {
+        "doc_id": "INV-001",
+        "doc_type": "invoice",
+        "field": "subtotal",
+        "expected": "1852.50",
+        "got": "INR 1852. 50 GST",
+        "correct": true
+      },
+      {
+        "doc_id": "INV-001",
+        "doc_type": "invoice",
+        "field": "tax",
+        "expected": "333.45",
+        "got": "INR 333. 45",
+        "correct": true
+      },
+      {
+        "doc_id": "INV-001",
+        "doc_type": "invoice",
+        "field": "total",
+        "expected": "2185.95",
+        "got": "INR 2185. 95",
+        "correct": true
+      },
+      {
+        "doc_id": "INV-002",
+        "doc_type": "invoice",
+        "field": "invoice_no",
+        "expected": "INV-2026-0143",
+        "got": "INV - 2026 - 0143",
+        "correct": true
+      },
+      {
+        "doc_id": "INV-002",
+        "doc_type": "invoice",
+        "field": "vendor",
+        "expected": "LabCare Reagents Pvt Ltd",
+        "got": "TAX INVOICE LabCare Reagents Pvt Ltd",
+        "correct": true
+      },
+      {
+        "doc_id": "INV-002",
+        "doc_type": "invoice",
+        "field": "date",
+        "expected": "20 March 2026",
+        "got": "20 March 2026",
+        "correct": true
+      },
+      {
+        "doc_id": "INV-002",
+        "doc_type": "invoice",
+        "field": "subtotal",
+        "expected": "25000.00",
+        "got": "INR 25000. 00 GST Amount : INR 4500. 00",
+        "correct": true
+      },
+      {
+        "doc_id": "INV-002",
+        "doc_type": "invoice",
+        "field": "tax",
+        "expected": "4500.00",
+        "got": "INR 4500. 00",
+        "correct": true
+      },
+      {
+        "doc_id": "INV-002",
+        "doc_type": "invoice",
+        "field": "total",
+        "expected": "29500.00",
+        "got": "INR 29500. 00 Payment",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-001",
+        "doc_type": "clinical_form",
+        "field": "patient_name",
+        "expected": "Aarav Sharma",
+        "got": "Aarav Sharma",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-001",
+        "doc_type": "clinical_form",
+        "field": "dob",
+        "expected": "05 June 1991",
+        "got": "05 June 1991",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-001",
+        "doc_type": "clinical_form",
+        "field": "visit_date",
+        "expected": "12 March 2026",
+        "got": "12 March 2026",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-001",
+        "doc_type": "clinical_form",
+        "field": "diagnosis",
+        "expected": "Acute bacterial sinusitis",
+        "got": "Acute bacterial sinusitis",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-001",
+        "doc_type": "clinical_form",
+        "field": "blood_pressure",
+        "expected": "122/78 mmHg",
+        "got": "122 / 78 mmHg",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-001",
+        "doc_type": "clinical_form",
+        "field": "heart_rate",
+        "expected": "76 bpm",
+        "got": "76 bpm",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-001",
+        "doc_type": "clinical_form",
+        "field": "temperature",
+        "expected": "99.1 F",
+        "got": "99. 1",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-001",
+        "doc_type": "clinical_form",
+        "field": "physician",
+        "expected": "Dr. Meera Nair",
+        "got": "Dr. Meera Nair",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-002",
+        "doc_type": "clinical_form",
+        "field": "patient_name",
+        "expected": "Priya Verma",
+        "got": "Priya Verma",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-002",
+        "doc_type": "clinical_form",
+        "field": "dob",
+        "expected": "22 November 1997",
+        "got": "22 November 1997",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-002",
+        "doc_type": "clinical_form",
+        "field": "visit_date",
+        "expected": "18 March 2026",
+        "got": "18 March 2026",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-002",
+        "doc_type": "clinical_form",
+        "field": "diagnosis",
+        "expected": "Allergic rhinitis",
+        "got": "Allergic rhinitis",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-002",
+        "doc_type": "clinical_form",
+        "field": "blood_pressure",
+        "expected": "118/74 mmHg",
+        "got": "118 / 74 mmHg",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-002",
+        "doc_type": "clinical_form",
+        "field": "heart_rate",
+        "expected": "82 bpm",
+        "got": "82 bpm",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-002",
+        "doc_type": "clinical_form",
+        "field": "temperature",
+        "expected": "98.6 F",
+        "got": "98. 6",
+        "correct": true
+      },
+      {
+        "doc_id": "CF-002",
+        "doc_type": "clinical_form",
+        "field": "physician",
+        "expected": "Dr. Arjun Patel",
+        "got": "Dr. Arjun Patel",
+        "correct": true
+      }
+    ],
+    "summary": {
+      "correct": 62,
+      "total": 64,
+      "accuracy": 0.969
+    }
+  },
+  "rag_qa": {
+    "questions": [
+      {
+        "q": "What drug was prescribed to Aarav Sharma?",
+        "expected": "Amoxicillin",
+        "source": "RX-001",
+        "question": "What drug was prescribed to Aarav Sharma?",
+        "answer": "Amoxicillin Dosage",
+        "qa_score": 0.166,
+        "sources": [
+          "RX-001"
+        ],
+        "correct": true,
+        "source_correct": true
+      },
+      {
+        "q": "What is the total amount of invoice INV-2026-0142?",
+        "expected": "2185.95",
+        "source": "INV-001",
+        "question": "What is the total amount of invoice INV-2026-0142?",
+        "answer": "INR 2185. 95",
+        "qa_score": 0.432,
+        "sources": [
+          "INV-001"
+        ],
+        "correct": true,
+        "source_correct": true
+      },
+      {
+        "q": "What was Priya Verma's Vitamin D result?",
+        "expected": "22",
+        "source": "LAB-002",
+        "question": "What was Priya Verma's Vitamin D result?",
+        "answer": "Test 2 : Vitamin D - 22 ng / mL",
+        "qa_score": 0.262,
+        "sources": [
+          "LAB-002"
+        ],
+        "correct": true,
+        "source_correct": true
+      },
+      {
+        "q": "What is Aarav Sharma's diagnosis?",
+        "expected": "Acute bacterial sinusitis",
+        "source": "CF-001",
+        "question": "What is Aarav Sharma's diagnosis?",
+        "answer": "Acute bacterial sinusitis",
+        "qa_score": 0.178,
+        "sources": [
+          "CF-001"
+        ],
+        "correct": true,
+        "source_correct": true
+      },
+      {
+        "q": "What is the haemoglobin result in LAB-001?",
+        "expected": "13.8",
+        "source": "LAB-001",
+        "question": "What is the haemoglobin result in LAB-001?",
+        "answer": "13. 8 g / dL",
+        "qa_score": 0.8,
+        "sources": [
+          "LAB-001"
+        ],
+        "correct": true,
+        "source_correct": true
+      },
+      {
+        "q": "Who is the attending physician for Priya Verma?",
+        "expected": "Arjun Patel",
+        "source": "CF-002",
+        "question": "Who is the attending physician for Priya Verma?",
+        "answer": "Arjun Patel",
+        "qa_score": 0.618,
+        "sources": [
+          "CF-002"
+        ],
+        "correct": true,
+        "source_correct": true
+      },
+      {
+        "q": "What is the invoice number of the LabCare Reagents invoice?",
+        "expected": "INV-2026-0143",
+        "source": "INV-002",
+        "question": "What is the invoice number of the LabCare Reagents invoice?",
+        "answer": "INV - 2026 - 0143",
+        "qa_score": 0.458,
+        "sources": [
+          "INV-002"
+        ],
+        "correct": true,
+        "source_correct": true
+      },
+      {
+        "q": "What is the dosage of Cetirizine prescribed to Priya Verma?",
+        "expected": "10 mg",
+        "source": "RX-002",
+        "question": "What is the dosage of Cetirizine prescribed to Priya Verma?",
+        "answer": "1 : 10 mg",
+        "qa_score": 0.847,
+        "sources": [
+          "RX-002"
+        ],
+        "correct": true,
+        "source_correct": true
+      }
+    ],
+    "summary": {
+      "correct": 8,
+      "total": 8,
+      "accuracy": 1.0,
+      "retrieval_accuracy": 1.0
+    }
+  }
+}

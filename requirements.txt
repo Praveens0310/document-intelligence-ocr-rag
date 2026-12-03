@@ -1,0 +1,17 @@
+# Install PyTorch (CPU) first, from the PyTorch CPU wheel index:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# Then install the rest:
+#   pip install -r requirements.txt
+#
+# System dependency (not pip): the Tesseract OCR binary
+#   Ubuntu/Debian:  sudo apt install tesseract-ocr
+#   macOS:         brew install tesseract
+transformers>=4.40
+sentence-transformers>=3.0
+langchain>=0.3
+langchain-community>=0.3
+langchain-huggingface>=0.1
+langchain-text-splitters>=0.3
+faiss-cpu>=1.8
+pytesseract>=0.3.13
+pillow>=10.0

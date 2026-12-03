@@ -1,0 +1,50 @@
+[
+  {
+    "doc_id": "RX-001",
+    "doc_type": "prescription",
+    "text": "PRESCRIPTION\n\nSunrise Multispeciality Clinic (Demo) - SYNTHETIC DOCUMENT\nPatient Name: Aarav Sharma\n\nAge: 34 years\n\nDoctor: Dr. Meera Nair\n\nGeneral Medicine | Reg. No. DEMO-12345\n\nDate: 12 March 2026\n\nPrescription No: RX-001\n\nPrescribed Medicines:\n\nMedicine 1: Amoxicillin\n\nDosage 1: 500 mg\n\nInstructions 1: 1 tablet three times a day for 7 days\nMedicine 2: Paracetamol\n\nDosage 2: 650 mg\n\nInstructions 2: 1 tablet twice a day for 5 days\n\nThis is a synthetic test document. No real patient data.",
+    "mean_confidence": 94.9
+  },
+  {
+    "doc_id": "RX-002",
+    "doc_type": "prescription",
+    "text": "PRESCRIPTION\n\nSunrise Multispeciality Clinic (Demo) - SYNTHETIC DOCUMENT\nPatient Name: Priya Verma\n\nAge: 28 years\n\nDoctor: Dr. Arjun Patel\n\nGeneral Medicine | Reg. No. DEMO-12345\n\nDate: 18 March 2026\n\nPrescription No: RX-002\n\nPrescribed Medicines:\n\nMedicine 1: Cetirizine\n\nDosage 1:10 mg\n\nInstructions 1: 1 tablet once a day at night for 10 days\nMedicine 2: Omeprazole\n\nDosage 2: 20 mg\n\nInstructions 2: 1 capsule once a day before breakfast for 14 days\nThis is a synthetic test document. No real patient data.",
+    "mean_confidence": 95.2
+  },
+  {
+    "doc_id": "LAB-001",
+    "doc_type": "lab_report",
+    "text": "LABORATORY REPORT\n\nCityCare Diagnostics (Demo) - SYNTHETIC DOCUMENT\n\nPatient Name: Aarav Sharma\n\nAge: 34 years\n\nSample collected: 12 March 2026\n\nReport No: LAB-001\n\nTest Results:\n\nTest 1: Haemoglobin - 13.8 g/dL (Reference Range: 13.0 - 17.0)\nTest 2: Fasting Glucose - 98 mg/dL (Reference Range: 70 - 99)\nTest 3: Total Cholesterol - 186 mg/dL (Reference Range: 0 - 200)\nMethod: Automated analyser. Results to be correlated clinically.\nAuthorised by: Dr. R. lyer, Pathologist (Demo)\n\nThis is a synthetic test document. No real patient data.",
+    "mean_confidence": 94.7
+  },
+  {
+    "doc_id": "LAB-002",
+    "doc_type": "lab_report",
+    "text": "LABORATORY REPORT\n\nCityCare Diagnostics (Demo) - SYNTHETIC DOCUMENT\n\nPatient Name: Priya Verma\n\nAge: 28 years\n\nSample collected: 19 March 2026\n\nReport No: LAB-002\n\nTest Results:\n\nTest 1: Haemoglobin - 12.1 g/dL (Reference Range: 12.0 - 15.5)\nTest 2: Vitamin D - 22 ng/mL (Reference Range: 30 - 100)\n\nTest 3: TSH - 2.4 mlU/L (Reference Range: 0.4 - 4.0)\n\nMethod: Automated analyser. Results to be correlated clinically.\nAuthorised by: Dr. R. lyer, Pathologist (Demo)\n\nThis is a synthetic test document. No real patient data.",
+    "mean_confidence": 94.9
+  },
+  {
+    "doc_id": "INV-001",
+    "doc_type": "invoice",
+    "text": "TAX INVOICE\n\nMediSupply Pharma Distributors (Demo) - SYNTHETIC DOCUMENT\nInvoice No: INV-2026-0142\n\nDate: 15 March 2026\n\nBilled to: Sunrise Multispeciality Clinic (Demo)\nItem Qty Unit Price Amount\nAmoxicillin 500mg 100 8.50 850.00\nParacetamol 650mg 200 2.20 440.00\nCetirizine 10mg 150 3.75 562.50\nSubtotal: INR 1852.50\n\nGST Amount: INR 333.45 (rate 18%)\n\nTotal: INR 2185.95\n\nPayment due within 30 days.\n\nThis is a synthetic test document. No real patient data.",
+    "mean_confidence": 93.3
+  },
+  {
+    "doc_id": "INV-002",
+    "doc_type": "invoice",
+    "text": "TAX INVOICE\n\nLabCare Reagents Pvt Ltd (Demo) - SYNTHETIC DOCUMENT\nInvoice No: INV-2026-0143\n\nDate: 20 March 2026\n\nBilled to: Sunrise Multispeciality Clinic (Demo)\nItem Qty Unit Price Amount\nGlucose Test Strips 50 320.00 16000.00\nHbA1c Test Kits 20 450.00 9000.00\nSubtotal: INR 25000.00\n\nGST Amount: INR 4500.00 (rate 18%)\n\nTotal: INR 29500.00\n\nPayment due within 30 days.\n\nThis is a synthetic test document. No real patient data.",
+    "mean_confidence": 91.9
+  },
+  {
+    "doc_id": "CF-001",
+    "doc_type": "clinical_form",
+    "text": "CLINICAL VISIT FORM\n\nSunrise Multispeciality Clinic (Demo) - SYNTHETIC DOCUMENT\nPatient Name: Aarav Sharma\n\nDate of Birth: 05 June 1991\n\nVisit Date: 12 March 2026\n\nForm No: CF-001\n\nDiagnosis: Acute bacterial sinusitis\nVital Signs:\n\nBlood Pressure: 122/78 mmHg\n\nHeart Rate: 76 bpm\n\nTemperature: 99.1 F\n\nAttending Physician: Dr. Meera Nair\nFollow-up in 2 weeks.\n\nThis is a synthetic test document. No real patient data.",
+    "mean_confidence": 94.3
+  },
+  {
+    "doc_id": "CF-002",
+    "doc_type": "clinical_form",
+    "text": "CLINICAL VISIT FORM\n\nSunrise Multispeciality Clinic (Demo) - SYNTHETIC DOCUMENT\nPatient Name: Priya Verma\n\nDate of Birth: 22 November 1997\n\nVisit Date: 18 March 2026\n\nForm No: CF-002\n\nDiagnosis: Allergic rhinitis\n\nVital Signs:\n\nBlood Pressure: 118/74 mmHg\n\nHeart Rate: 82 bpm\n\nTemperature: 98.6 F\n\nAttending Physician: Dr. Arjun Patel\nFollow-up in 2 weeks.\n\nThis is a synthetic test document. No real patient data.",
+    "mean_confidence": 95.0
+  }
+]

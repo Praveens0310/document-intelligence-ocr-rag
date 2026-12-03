@@ -1,0 +1,306 @@
+[
+  {
+    "doc_id": "RX-001",
+    "doc_type": "prescription",
+    "fields": {
+      "patient_name": {
+        "value": "Aarav Sharma Age : 34 years Doctor : Dr. Meera Nair General Medicine",
+        "score": 0.161
+      },
+      "age": {
+        "value": "34",
+        "score": 0.619
+      },
+      "doctor_name": {
+        "value": "Dr. Meera Nair General Medicine",
+        "score": 0.646
+      },
+      "date": {
+        "value": "12 March 2026",
+        "score": 0.989
+      },
+      "drug_1": {
+        "value": "Amoxicillin Dosage",
+        "score": 0.913
+      },
+      "dosage_1": {
+        "value": "1 : 500 mg",
+        "score": 0.459
+      },
+      "instruction_1": {
+        "value": "Amoxicillin Dosage 1 : 500 mg Instructions 1 : 1 tablet three times a day",
+        "score": 0.172
+      },
+      "drug_2": {
+        "value": "Paracetamol Dosage 2 : 650 mg Instructions 2 : 1 tablet twice a day for 5 days This is a synthetic test document",
+        "score": 0.427
+      },
+      "dosage_2": {
+        "value": "2 : 650 mg",
+        "score": 0.352
+      }
+    }
+  },
+  {
+    "doc_id": "RX-002",
+    "doc_type": "prescription",
+    "fields": {
+      "patient_name": {
+        "value": "Priya Verma Age : 28 years Doctor : Dr. Arjun Patel General Medicine",
+        "score": 0.245
+      },
+      "age": {
+        "value": "28",
+        "score": 0.663
+      },
+      "doctor_name": {
+        "value": "Arjun Patel General Medicine",
+        "score": 0.607
+      },
+      "date": {
+        "value": "18 March 2026",
+        "score": 0.987
+      },
+      "drug_1": {
+        "value": "Cetirizine Dosage",
+        "score": 0.823
+      },
+      "dosage_1": {
+        "value": "1 : 10 mg",
+        "score": 0.434
+      },
+      "instruction_1": {
+        "value": "Cetirizine Dosage 1 : 10 mg",
+        "score": 0.166
+      },
+      "drug_2": {
+        "value": "Omeprazole Dosage",
+        "score": 0.32
+      },
+      "dosage_2": {
+        "value": "2 : 20 mg",
+        "score": 0.305
+      }
+    }
+  },
+  {
+    "doc_id": "LAB-001",
+    "doc_type": "lab_report",
+    "fields": {
+      "patient_name": {
+        "value": "Aarav Sharma",
+        "score": 0.319
+      },
+      "age": {
+        "value": "34 years",
+        "score": 0.654
+      },
+      "date": {
+        "value": "12 March 2026",
+        "score": 0.973
+      },
+      "test_1": {
+        "value": "Haemoglobin - 13. 8 g / dL",
+        "score": 0.83
+      },
+      "test_1_value": {
+        "value": "Haemoglobin - 13. 8 g / dL",
+        "score": 0.59
+      },
+      "test_1_unit": {
+        "value": "Haemoglobin - 13. 8 g / dL",
+        "score": 0.798
+      },
+      "test_1_range": {
+        "value": "13. 0 - 17. 0",
+        "score": 0.72
+      },
+      "test_2": {
+        "value": "Fasting Glucose - 98 mg / dL",
+        "score": 0.849
+      },
+      "test_2_value": {
+        "value": "Fasting Glucose - 98 mg / dL",
+        "score": 0.709
+      }
+    }
+  },
+  {
+    "doc_id": "LAB-002",
+    "doc_type": "lab_report",
+    "fields": {
+      "patient_name": {
+        "value": "Priya Verma",
+        "score": 0.212
+      },
+      "age": {
+        "value": "28 years",
+        "score": 0.554
+      },
+      "date": {
+        "value": "19 March 2026",
+        "score": 0.974
+      },
+      "test_1": {
+        "value": "Haemoglobin - 12. 1 g / dL",
+        "score": 0.781
+      },
+      "test_1_value": {
+        "value": "Haemoglobin - 12. 1 g / dL",
+        "score": 0.523
+      },
+      "test_1_unit": {
+        "value": "Haemoglobin - 12. 1 g / dL",
+        "score": 0.698
+      },
+      "test_1_range": {
+        "value": "12. 0 - 15. 5",
+        "score": 0.862
+      },
+      "test_2": {
+        "value": "Vitamin D - 22 ng / mL",
+        "score": 0.77
+      },
+      "test_2_value": {
+        "value": "Vitamin D - 22 ng / mL",
+        "score": 0.479
+      }
+    }
+  },
+  {
+    "doc_id": "INV-001",
+    "doc_type": "invoice",
+    "fields": {
+      "invoice_no": {
+        "value": "INV - 2026 - 0142",
+        "score": 0.801
+      },
+      "vendor": {
+        "value": "TAX INVOICE MediSupply Pharma Distributors",
+        "score": 0.411
+      },
+      "date": {
+        "value": "15 March 2026",
+        "score": 0.981
+      },
+      "subtotal": {
+        "value": "INR 1852. 50 GST",
+        "score": 0.015
+      },
+      "tax": {
+        "value": "INR 333. 45",
+        "score": 0.263
+      },
+      "total": {
+        "value": "INR 2185. 95",
+        "score": 0.652
+      }
+    }
+  },
+  {
+    "doc_id": "INV-002",
+    "doc_type": "invoice",
+    "fields": {
+      "invoice_no": {
+        "value": "INV - 2026 - 0143",
+        "score": 0.866
+      },
+      "vendor": {
+        "value": "TAX INVOICE LabCare Reagents Pvt Ltd",
+        "score": 0.354
+      },
+      "date": {
+        "value": "20 March 2026",
+        "score": 0.99
+      },
+      "subtotal": {
+        "value": "INR 25000. 00 GST Amount : INR 4500. 00",
+        "score": 0.262
+      },
+      "tax": {
+        "value": "INR 4500. 00",
+        "score": 0.212
+      },
+      "total": {
+        "value": "INR 29500. 00 Payment",
+        "score": 0.534
+      }
+    }
+  },
+  {
+    "doc_id": "CF-001",
+    "doc_type": "clinical_form",
+    "fields": {
+      "patient_name": {
+        "value": "Aarav Sharma",
+        "score": 0.867
+      },
+      "dob": {
+        "value": "05 June 1991",
+        "score": 0.859
+      },
+      "visit_date": {
+        "value": "12 March 2026",
+        "score": 0.117
+      },
+      "diagnosis": {
+        "value": "Acute bacterial sinusitis",
+        "score": 0.173
+      },
+      "blood_pressure": {
+        "value": "122 / 78 mmHg",
+        "score": 0.633
+      },
+      "heart_rate": {
+        "value": "76 bpm",
+        "score": 0.953
+      },
+      "temperature": {
+        "value": "99. 1",
+        "score": 0.114
+      },
+      "physician": {
+        "value": "Dr. Meera Nair",
+        "score": 0.443
+      }
+    }
+  },
+  {
+    "doc_id": "CF-002",
+    "doc_type": "clinical_form",
+    "fields": {
+      "patient_name": {
+        "value": "Priya Verma",
+        "score": 0.182
+      },
+      "dob": {
+        "value": "22 November 1997",
+        "score": 0.833
+      },
+      "visit_date": {
+        "value": "18 March 2026",
+        "score": 0.274
+      },
+      "diagnosis": {
+        "value": "Allergic rhinitis",
+        "score": 0.364
+      },
+      "blood_pressure": {
+        "value": "118 / 74 mmHg",
+        "score": 0.659
+      },
+      "heart_rate": {
+        "value": "82 bpm",
+        "score": 0.938
+      },
+      "temperature": {
+        "value": "98. 6",
+        "score": 0.381
+      },
+      "physician": {
+        "value": "Dr. Arjun Patel",
+        "score": 0.527
+      }
+    }
+  }
+]
